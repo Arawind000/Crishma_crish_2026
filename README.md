@@ -9,9 +9,9 @@ A festive classroom Secret Santa web application built with React, TypeScript, T
 - Responsive layout and unit tests
 
 ## Portfolio edition
-The prepared sanitized source package uses fictional participants and removes production configuration and original allocations. Source upload is pending.
+This copy removes the real roster, original allocations, organizer email and production backend configuration. SQL seed data uses fictional participants and a deterministic one-way cycle. The live event is not connected to this copy.
 
-## Development
-After uploading the source, install Bun, run `bun install`, copy `.env.example` to `.env.local` and configure a separate Supabase test project. Run `bun run dev`, `bun run test` or `bun run build`.
+## Local development
+Install Bun, run `bun install`, copy `.env.example` to `.env.local` and configure a separate Supabase test project. Run `bun run dev`, `bun run test` or `bun run build`.
 
-Historical SQL migrations lack the newer date-of-birth RPCs used by the frontend. Implement these before deployment. This is a source-code reference, not a verified deployable demo.
+The exported SQL migrations are historical and do not include the newer date-of-birth RPCs called by the frontend. A complete backend setup requires implementing those RPCs and configuring organizer authentication before use. This edition is source-code reference, not a verified deployable demo. Never use real student birth dates for a public demo.
